@@ -12,3 +12,6 @@ Desenvolvimento de Sistemas
 
 3DS
 
+## Objetivo
+
+Praticar os principais comandos do Git e GitHub.
